@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Soluciones Eléctricas | MORELEC</title>
+  <title>Soluciones | MORELEC</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -11,7 +11,10 @@
     <div class="container nav-wrap">
       <a class="brand" href="index.html">
         <img src="assets/logo.jpg" alt="Logo MORELEC" class="brand-logo" onerror="this.style.display='none'" />
-        <span>MORELEC</span>
+        <span class="brand-text">
+          <strong>MORELEC</strong>
+          <small>Brightening our future</small>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="index.html">Inicio</a>
@@ -23,80 +26,97 @@
     </div>
   </header>
 
-  <main class="section">
-    <div class="container">
-      <p class="eyebrow">Catálogo de soluciones</p>
-      <h1>Soluciones eléctricas por especialidad</h1>
-      <p class="lead">
-        Fotografías de referencia del sector; al publicar en tu repositorio puedes sustituirlas por tus propias imágenes en <code>assets/</code>.
-      </p>
+  <main>
+    <section class="band-dark page-hero">
+      <div class="container">
+        <p class="eyebrow">Catálogo técnico</p>
+        <h1>Soluciones eléctricas por especialidad</h1>
+        <p class="lead">Cada intervención se dimensiona según carga real, continuidad de servicio y normativa vigente.</p>
+      </div>
+    </section>
+    <div class="accent-divider"></div>
 
-      <div class="cards-grid">
-        <article id="industrial" class="card">
+    <section class="band-light section">
+      <div class="container cards-grid">
+        <article id="industrial" class="service-card">
           <img
             src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80"
             alt="Cuadros eléctricos y automatización industrial"
           />
           <div class="card-body">
-            <span class="card-tag">Cuadros y maniobra</span>
+            <span class="tag">Cuadros y maniobra</span>
             <h2>Cuadros generales y secundarios</h2>
             <p>Montaje, renovación de protecciones, selectividad, embarrados y esquemas claros para facilitar el mantenimiento.</p>
-            <ul class="mini-list">
+            <ul class="check-list">
               <li>Sustitución de interruptores y diferenciales</li>
               <li>Reordenación y rotulación de circuitos</li>
               <li>Preparación para ampliaciones de carga</li>
             </ul>
-            <a href="contacto.html?servicio=Cuadros%20y%20maniobra" class="link-arrow">Pedir presupuesto →</a>
+            <a href="contacto.html?servicio=Cuadros%20y%20maniobra" class="link-cyan">Pedir presupuesto →</a>
           </div>
         </article>
 
-        <article id="terciario" class="card">
+        <article id="terciario" class="service-card">
           <img
             src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80"
-            alt="Canalizaciones e instalación en nave o local"
+            alt="Instalación industrial y canalizaciones"
           />
           <div class="card-body">
-            <span class="card-tag">Instalación</span>
+            <span class="tag">Instalación</span>
             <h2>Instalación industrial, comercial y oficinas</h2>
             <p>Tendido de líneas, bandejas portacables, tomas trifásicas y circuitos dedicados minimizando paradas.</p>
-            <ul class="mini-list">
+            <ul class="check-list">
               <li>Adecuación de locales y puestos de trabajo</li>
               <li>Circuitos de maquinaria y climatización</li>
               <li>Sistemas de alimentación ininterrumpida (SAI)</li>
             </ul>
-            <a href="contacto.html?servicio=Instalacion%20industrial" class="link-arrow">Pedir presupuesto →</a>
+            <a href="contacto.html?servicio=Instalacion%20industrial" class="link-cyan">Pedir presupuesto →</a>
           </div>
         </article>
 
-        <article id="comunidades" class="card">
+        <article id="comunidades" class="service-card">
           <img
             src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
-            alt="Infraestructura técnica y eficiencia energética"
+            alt="Eficiencia energética y calidad de red"
           />
           <div class="card-body">
-            <span class="card-tag">Eficiencia</span>
+            <span class="tag">Eficiencia</span>
             <h2>Eficiencia energética y calidad de suministro</h2>
             <p>Reducción de consumos y penalizaciones mediante iluminación LED técnica, baterías de condensadores y análisis.</p>
-            <ul class="mini-list">
+            <ul class="check-list">
               <li>Iluminación interior, exterior y emergencia</li>
               <li>Compensación de energía reactiva</li>
               <li>Detección de desequilibrios y armónicos</li>
             </ul>
-            <a href="contacto.html?servicio=Eficiencia%20energetica" class="link-arrow">Pedir presupuesto →</a>
+            <a href="contacto.html?servicio=Eficiencia%20energetica" class="link-cyan">Pedir presupuesto →</a>
           </div>
         </article>
       </div>
-    </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-wrap">
-      <div><strong>MORELEC</strong> · <span>Calle del Río Nervión, 2 · 28913, Leganés (Madrid) · morelecservices.com</span></div>
-      <div class="footer-links">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">MORELEC</strong>
+        <p>Dirección técnica: Erik Moreno Delgado<br />Calle del Río Nervión, 2 · 28913, Leganés (Madrid)</p>
+      </div>
+      <div class="footer-col">
+        <h4>Secciones</h4>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Soluciones</a>
+        <a href="normativa.html">Normativa</a>
+        <a href="proyectos.html">Proyectos</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
         <a href="tel:+34614997853">+34 614 99 78 53</a>
         <a href="mailto:general.morelec@gmail.com">general.morelec@gmail.com</a>
         <a href="mailto:erikmorenodelgado11@gmail.com">erikmorenodelgado11@gmail.com</a>
       </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© MORELEC · morelecservices.com</span>
     </div>
   </footer>
 </body>

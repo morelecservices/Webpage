@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MORELEC | Instalaciones Eléctricas, Automatización y Mantenimiento</title>
-  <meta name="description" content="MORELEC: instalaciones eléctricas, automatización, mantenimiento industrial y comercial, cuadros de maniobra y legalización en Madrid." />
+  <meta name="description" content="MORELEC: instalaciones eléctricas en baja tensión, automatización, mantenimiento industrial y comercial, cuadros de maniobra y legalización en Madrid." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -12,7 +12,10 @@
     <div class="container nav-wrap">
       <a class="brand" href="index.html">
         <img src="assets/logo.jpg" alt="Logo MORELEC" class="brand-logo" onerror="this.style.display='none'" />
-        <span>MORELEC</span>
+        <span class="brand-text">
+          <strong>MORELEC</strong>
+          <small>Brightening our future</small>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="index.html" class="active">Inicio</a>
@@ -25,108 +28,136 @@
   </header>
 
   <main>
-    <section class="hero">
+    <!-- BANDA 1: OSCURA (MARINO CORPORATIVO) -->
+    <section class="band-dark hero">
       <div class="container hero-grid">
         <div>
           <p class="eyebrow">Instalaciones eléctricas · Automatización · Mantenimiento</p>
-          <h1>Continuidad eléctrica y ejecución técnica sin improvisaciones.</h1>
+          <h1>Ingeniería eléctrica y ejecución fiable para industria y empresa.</h1>
           <p class="lead">
-            En <strong>MORELEC</strong> ejecutamos, adecuamos y mantenemos instalaciones eléctricas en baja tensión,
-            cuadros de distribución y automatización con enfoque documental y cumplimiento normativo.
+            En <strong>MORELEC</strong> diseñamos, ejecutamos y mantenemos instalaciones en baja tensión,
+            cuadros de distribución y sistemas de control con trazabilidad documental y cumplimiento normativo.
           </p>
           <div class="actions">
-            <a href="contacto.html" class="btn-primary">Solicitar estudio o presupuesto</a>
-            <a href="servicios.html" class="btn-secondary">Ver soluciones</a>
+            <a href="contacto.html" class="btn-primary">Solicitar presupuesto</a>
+            <a href="servicios.html" class="btn-outline-light">Explorar soluciones</a>
           </div>
-          <ul class="trust-list">
-            <li>Cuadros y acometidas</li>
-            <li>Mantenimiento preventivo</li>
-            <li>Apoyo a legalización</li>
-          </ul>
         </div>
-
-        <aside class="hero-card">
+        <div class="hero-media">
           <img
             src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80"
-            alt="Técnico revisando cuadro eléctrico"
+            alt="Técnico revisando cuadro eléctrico industrial"
             onerror="this.src='assets/logo.jpg'"
           />
-          <div class="hero-card-caption">
-            <div>
-              <strong>Atención técnica directa</strong>
-              <span>general.morelec@gmail.com</span>
-            </div>
-            <span class="badge">morelecservices.com</span>
+          <div class="hero-media-bar">
+            <span>Atención directa · Leganés (Madrid)</span>
+            <a href="tel:+34614997853">+34 614 99 78 53</a>
           </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section strip">
-      <div class="container sectors-grid">
-        <a href="servicios.html#industrial" class="sector-box">
-          <span class="sector-tag">01 · Industria</span>
-          <h2>Naves y talleres</h2>
-          <p>Líneas de fuerza, bandejas, compensación de reactiva y paradas programadas.</p>
-        </a>
-        <a href="servicios.html#terciario" class="sector-box">
-          <span class="sector-tag">02 · Terciario</span>
-          <h2>Locales, oficinas y comercios</h2>
-          <p>Iluminación técnica, cuadros secundarios, SAI y adecuación a actividad.</p>
-        </a>
-        <a href="servicios.html#comunidades" class="sector-box">
-          <span class="sector-tag">03 · Edificación</span>
-          <h2>Comunidades y garajes</h2>
-          <p>Cuadros de servicios comunes, ventilación/extracción, alumbrado de emergencia y recarga.</p>
-        </a>
-        <a href="normativa.html" class="sector-box">
-          <span class="sector-tag">04 · Control</span>
-          <h2>Revisiones y legalización</h2>
-          <p>Preparación ante inspecciones, termografía, tierras y documentación técnica.</p>
-        </a>
+    <!-- FRANJA DE ACENTO -->
+    <div class="accent-divider"></div>
+
+    <!-- BANDA 2: CLARA (BLANCO LIMPIO) -->
+    <section class="band-light section">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow-dark">Sectores atendidos</p>
+            <h2>Soluciones adaptadas a cada instalación</h2>
+          </div>
+          <a href="servicios.html" class="link-cyan">Ver catálogo completo →</a>
+        </div>
+
+        <div class="sectors-grid">
+          <a href="servicios.html#industrial" class="sector-card">
+            <span class="num">01</span>
+            <h3>Industria y naves</h3>
+            <p>Líneas de fuerza, bandejas, cuadros generales, compensación de reactiva y paradas programadas.</p>
+          </a>
+          <a href="servicios.html#terciario" class="sector-card">
+            <span class="num">02</span>
+            <h3>Locales y oficinas</h3>
+            <p>Iluminación técnica, cuadros secundarios, circuitos dedicados, SAI y adecuación a actividad.</p>
+          </a>
+          <a href="servicios.html#comunidades" class="sector-card">
+            <span class="num">03</span>
+            <h3>Comunidades y garajes</h3>
+            <p>Servicios comunes, alumbrado de emergencia, ventilación y puntos de recarga.</p>
+          </a>
+          <a href="normativa.html" class="sector-card">
+            <span class="num">04</span>
+            <h3>Normativa y OCA</h3>
+            <p>Termografía, medición de tierras, subsanación de defectos y documentación técnica.</p>
+          </a>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- BANDA 3: GRIS CLARO MUY LIMPIO -->
+    <section class="band-soft section">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Metodología de trabajo</p>
-          <h2>Cómo abordamos cada intervención</h2>
+          <p class="eyebrow-dark">Metodología</p>
+          <h2>Cómo trabajamos cada proyecto</h2>
         </div>
         <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-num">1</span>
-            <h3>Levantamiento y diagnóstico</h3>
-            <p>Revisión en campo, toma de datos de carga, detección de puntos calientes y viabilidad normativa.</p>
+          <article class="step-item">
+            <span class="step-badge">Paso 1</span>
+            <h3>Diagnóstico en campo</h3>
+            <p>Toma de datos de carga, inspección visual y termográfica, y revisión de cumplimiento normativo.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">2</span>
-            <h3>Propuesta cerrada y materiales</h3>
-            <p>Presupuesto desglosado con aparamenta de primeras marcas, plazos y planificación de cortes.</p>
+          <article class="step-item">
+            <span class="step-badge">Paso 2</span>
+            <h3>Propuesta técnica cerrada</h3>
+            <p>Presupuesto desglosado con aparamenta homologada, plazos y planificación de cortes.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">3</span>
-            <h3>Ejecución, pruebas y entrega</h3>
-            <p>Montaje limpio, mediciones de seguridad, etiquetado y soporte para puesta en servicio.</p>
+          <article class="step-item">
+            <span class="step-badge">Paso 3</span>
+            <h3>Ejecución y verificación</h3>
+            <p>Montaje limpio, etiquetado completo, pruebas de seguridad y entrega de documentación.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- BANDA 4: OSCURA (CTA FINAL) -->
+    <section class="band-dark section-sm">
+      <div class="container cta-row">
+        <div>
+          <p class="eyebrow">Dirección técnica</p>
+          <h2>¿Necesitas presupuesto o revisión urgente?</h2>
+          <p class="lead-sm">Respondemos directamente desde <strong>general.morelec@gmail.com</strong> o en el <strong>+34 614 99 78 53</strong>.</p>
+        </div>
+        <a href="contacto.html" class="btn-primary">Contactar ahora</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-wrap">
+    <div class="container footer-grid">
       <div>
-        <strong>MORELEC</strong> · <span>Calle del Río Nervión, 2 · 28913, Leganés (Madrid) · morelecservices.com</span>
+        <strong class="footer-brand">MORELEC</strong>
+        <p>Dirección técnica: Erik Moreno Delgado<br />Calle del Río Nervión, 2 · 28913, Leganés (Madrid)</p>
       </div>
-      <div class="footer-links">
+      <div class="footer-col">
+        <h4>Secciones</h4>
+        <a href="index.html">Inicio</a>
         <a href="servicios.html">Soluciones</a>
         <a href="normativa.html">Normativa</a>
         <a href="proyectos.html">Proyectos</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
         <a href="tel:+34614997853">+34 614 99 78 53</a>
         <a href="mailto:general.morelec@gmail.com">general.morelec@gmail.com</a>
         <a href="mailto:erikmorenodelgado11@gmail.com">erikmorenodelgado11@gmail.com</a>
       </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© MORELEC · morelecservices.com</span>
     </div>
   </footer>
 </body>
