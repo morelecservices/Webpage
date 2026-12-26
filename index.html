@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MORELEC | Instalaciones Eléctricas, Automatización y Mantenimiento</title>
+  <meta name="description" content="MORELEC - Dirección técnica y ejecución de instalaciones eléctricas, automatización y mantenimiento en Leganés, Madrid." />
+  <style>
+    :root {
+      --bg-dark: #0b1f33;
+      --bg-darker: #071524;
+      --cyan: #14a6c9;
+      --lime: #8cc63f;
+      --text-light: #f4f7fa;
+      --text-muted: #b3c4d4;
+      --card-bg: #102a45;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: rgba(7, 21, 36, 0.92);
+      border-bottom: 2px solid var(--cyan);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--cyan);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .brand img {
+      height: 36px;
+      border-radius: 4px;
+    }
+
+    nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--lime);
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      color: var(--lime);
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.6rem;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    .btn-primary {
+      background-color: var(--lime);
+      color: var(--bg-darker);
+    }
+
+    .btn-secondary {
+      border: 2px solid var(--cyan);
+      color: var(--cyan);
+    }
+
+    .hero-image {
+      background-color: var(--bg-darker);
+      border: 1px solid rgba(20, 166, 201, 0.35);
+      border-radius: 12px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .divider {
+      height: 4px;
+      background: linear-gradient(90deg, var(--lime), var(--cyan));
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-light);
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      margin-bottom: 2.5rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-top: 3px solid var(--cyan);
+      border-radius: 10px;
+      padding: 2rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-top-color: var(--lime);
+    }
+
+    .card-icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      color: var(--cyan);
+      margin-bottom: 0.7rem;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+    }
+
+    .about-box {
+      background-color: var(--bg-darker);
+      border-left: 4px solid var(--lime);
+      border-radius: 8px;
+      padding: 2.2rem;
+    }
+
+    .about-box h3 {
+      color: var(--text-light);
+      font-size: 1.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .about-role {
+      color: var(--lime);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .about-box p {
+      color: var(--text-muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .contact-item {
+      background-color: var(--card-bg);
+      border-radius: 10px;
+      padding: 1.6rem;
+      border: 1px solid rgba(20, 166, 201, 0.2);
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--lime);
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-item a,
+    .contact-item p {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 1.05rem;
+      word-break: break-word;
+    }
+
+    .contact-item a:hover {
+      color: var(--cyan);
+    }
+
+    footer {
+      background-color: var(--bg-darker);
+      border-top: 2px solid var(--lime);
+      text-align: center;
+      padding: 1.8rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 3rem 1.5rem;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="brand">
+        <img src="logo.jpg" alt="Logo MORELEC" onerror="this.style.display='none'" />
+        MORELEC
+      </a>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#sobre-mi">Dirección Técnica</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div>
+        <span class="hero-tag">Brightening our future</span>
+        <h1>Soluciones en <span>instalaciones eléctricas</span> y automatización</h1>
+        <p>Dirección técnica, ejecución de instalaciones y mantenimiento profesional en Leganés y la Comunidad de Madrid.</p>
+        <div class="hero-actions">
+          <a href="tel:+34614997853" class="btn btn-primary">Llamar ahora</a>
+          <a href="#contacto" class="btn btn-secondary">Pedir presupuesto</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="logo.jpg" alt="MORELEC - Brightening our future" />
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="servicios">
+      <h2 class="section-title">Servicios</h2>
+      <p class="section-subtitle">Cobertura técnica completa para viviendas, locales e industria.</p>
+      <div class="services-grid">
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Instalaciones Eléctricas</h3>
+          <p>Diseño, montaje y renovación de instalaciones eléctricas de baja tensión con máxima seguridad y normativa vigente.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Automatización</h3>
+          <p>Cuadros de control, maniobra y soluciones de automatización para optimizar el rendimiento y el consumo energético.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <h3>Mantenimiento</h3>
+          <p>Mantenimiento preventivo y correctivo, localización de averías y puesta a punto de instalaciones existentes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <div class="about-box">
+        <h3>Erik Moreno Delgado</h3>
+        <span class="about-role">Dirección técnica y ejecución de instalaciones</span>
+        <p>En <strong>MORELEC</strong> nos encargamos de cada proyecto desde la planificación técnica hasta la ejecución final, ofreciendo un trato directo, claridad en los presupuestos y resultados fiables.</p>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 class="section-title">Contacto</h2>
+      <p class="section-subtitle">Ponte en contacto directamente para consultas o presupuestos sin compromiso.</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span>Teléfono</span>
+          <a href="tel:+34614997853">+34 614 99 78 53</a>
+        </div>
+        <div class="contact-item">
+          <span>Correo electrónico</span>
+          <a href="mailto:erikmorenodelgado11@gmail.com">erikmorenodelgado11@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span>Ubicación</span>
+          <p>Calle del Río Nervión, 2<br />28913, Leganés (Madrid)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> MORELEC — Brightening our future. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
