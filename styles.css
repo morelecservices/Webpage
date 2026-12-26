@@ -1,12 +1,13 @@
 :root {
-  --bg: #0e1014;
-  --surface: #161920;
-  --surface-2: #1e232d;
-  --text: #f3f5f8;
-  --muted: #a6b0bf;
-  --line: #2a303c;
-  --accent: #d97724;
-  --accent-hover: #eb8934;
+  --bg: #0b131d;
+  --surface: #111b27;
+  --surface-2: #172434;
+  --text: #f3f6f9;
+  --muted: #a9b6c6;
+  --line: #24364a;
+  --accent: #7ac924;       /* Verde lima corporativo */
+  --accent-hover: #8ce032;
+  --accent-2: #1aa6c9;     /* Cian técnico sutil */
 }
 
 * { box-sizing: border-box; }
@@ -29,7 +30,7 @@ code { background: var(--surface-2); padding: 0.15rem 0.4rem; border-radius: 5px
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(14, 16, 20, 0.92);
+  background: rgba(11, 19, 29, 0.92);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -44,12 +45,13 @@ code { background: var(--surface-2); padding: 0.15rem 0.4rem; border-radius: 5px
 }
 
 .brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 700; letter-spacing: 0.08em; }
-.brand-logo { width: 34px; height: 34px; object-fit: cover; border-radius: 6px; }
+.brand-logo { width: 38px; height: 38px; object-fit: contain; border-radius: 6px; background: #091d2c; padding: 2px; }
 
 .nav-links { display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap; font-size: 0.94rem; }
-.nav-links a { color: var(--muted); padding: 0.35rem 0.55rem; }
-.nav-links a.active, .nav-links a:hover { color: var(--text); }
-.btn-nav { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.nav-links a { color: var(--muted); padding: 0.35rem 0.55rem; border-bottom: 2px solid transparent; }
+.nav-links a.active, .nav-links a:hover { color: var(--text); border-bottom-color: var(--accent); }
+.btn-nav { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); border-bottom-width: 1px; }
+.btn-nav:hover { border-color: var(--accent-2); }
 
 .hero { padding: 4.2rem 0 2.4rem; }
 .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 2.2rem; align-items: center; }
@@ -77,9 +79,10 @@ h1 { font-size: clamp(2rem, 4vw, 3.05rem); line-height: 1.14; margin: 0 0 1rem; 
   border: 1px solid transparent;
   cursor: pointer;
 }
-.btn-primary { background: var(--accent); color: #111; }
+.btn-primary { background: var(--accent); color: #09131a; }
 .btn-primary:hover { background: var(--accent-hover); }
 .btn-secondary { border-color: var(--line); background: var(--surface); color: var(--text); }
+.btn-secondary:hover { border-color: var(--accent-2); }
 .btn-sm { padding: 0.55rem 0.9rem; font-size: 0.88rem; }
 
 .trust-list {
@@ -92,6 +95,7 @@ h1 { font-size: clamp(2rem, 4vw, 3.05rem); line-height: 1.14; margin: 0 0 1rem; 
   color: var(--muted);
   font-size: 0.9rem;
 }
+.trust-list li::before { content: "▪ "; color: var(--accent-2); }
 
 .hero-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .hero-card img { width: 100%; height: 290px; object-fit: cover; display: block; }
@@ -105,7 +109,7 @@ h1 { font-size: clamp(2rem, 4vw, 3.05rem); line-height: 1.14; margin: 0 0 1rem; 
   color: var(--muted);
 }
 .hero-card-caption strong { display: block; color: var(--text); }
-.badge { border: 1px solid var(--line); padding: 0.25rem 0.55rem; border-radius: 999px; font-size: 0.78rem; }
+.badge { border: 1px solid var(--accent-2); color: #bfefff; padding: 0.25rem 0.6rem; border-radius: 999px; font-size: 0.78rem; }
 
 .section { padding: 3rem 0; }
 .strip { padding-top: 1rem; }
@@ -147,6 +151,7 @@ h1 { font-size: clamp(2rem, 4vw, 3.05rem); line-height: 1.14; margin: 0 0 1rem; 
   height: 30px;
   border-radius: 8px;
   background: var(--surface-2);
+  border: 1px solid var(--accent-2);
   color: var(--accent);
   font-weight: 700;
   margin-bottom: 0.75rem;
@@ -177,6 +182,7 @@ h1 { font-size: clamp(2rem, 4vw, 3.05rem); line-height: 1.14; margin: 0 0 1rem; 
   align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
+  border-left: 4px solid var(--accent);
 }
 .cta-banner h2 { margin: 0 0 0.3rem; font-size: 1.25rem; }
 .cta-banner p { margin: 0; color: var(--muted); }
@@ -197,6 +203,7 @@ input, select, textarea {
   color: var(--text);
   font: inherit;
 }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent-2); }
 
 .form-note { margin: 0; font-size: 0.86rem; color: var(--muted); }
 
