@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto y Presupuestos | MORELEC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.jpg" alt="Logo MORELEC" class="brand-logo" onerror="this.style.display='none'" />
+        <span>MORELEC</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Soluciones</a>
+        <a href="normativa.html">Normativa</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="contacto.html" class="active btn-nav">Presupuesto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow">Contacto directo</p>
+        <h1>Solicita presupuesto o revisión</h1>
+        <p class="lead">
+          Envía los datos básicos de tu instalación y te responderemos desde
+          <strong>general.morelec@gmail.com</strong>.
+        </p>
+
+        <div class="info-box">
+          <p><strong>Correo:</strong> <a id="mailText" href="mailto:general.morelec@gmail.com">general.morelec@gmail.com</a></p>
+          <button type="button" id="copyMailBtn" class="btn-secondary btn-sm">Copiar correo</button>
+          <p class="small-note">Si prefieres adjuntar fotos o planos, escríbenos directamente por correo tras el primer contacto.</p>
+        </div>
+      </div>
+
+      <form
+        class="form-card"
+        action="https://formsubmit.co/general.morelec@gmail.com"
+        method="POST"
+      >
+        <input type="hidden" name="_subject" value="Solicitud de presupuesto — MORELEC" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="_honey" style="display:none" />
+
+        <div class="two-cols">
+          <label>
+            Nombre o empresa *
+            <input type="text" name="nombre" required placeholder="Ej. Talleres Norte" />
+          </label>
+          <label>
+            Teléfono de contacto
+            <input type="tel" name="telefono" placeholder="Ej. +34 600 000 000" />
+          </label>
+        </div>
+
+        <div class="two-cols">
+          <label>
+            Correo electrónico *
+            <input type="email" name="email" required placeholder="cliente@empresa.com" />
+          </label>
+          <label>
+            Ubicación / municipio *
+            <input type="text" name="ubicacion" required placeholder="Ciudad o polígono" />
+          </label>
+        </div>
+
+        <label>
+          Tipo de actuación *
+          <select id="servicioSelect" name="servicio">
+            <option value="Cuadros y maniobra">Cuadros y maniobra</option>
+            <option value="Instalacion industrial">Instalación industrial / comercial</option>
+            <option value="Eficiencia energetica">Eficiencia energética y calidad</option>
+            <option value="Revision y normativa">Revisión, termografía o legalización</option>
+            <option value="Mantenimiento / averia">Mantenimiento o avería</option>
+          </select>
+        </label>
+
+        <label>
+          Detalles de la instalación *
+          <textarea name="mensaje" rows="5" required placeholder="Potencia estimada, tipo de suministro, plazos o urgencia..."></textarea>
+        </label>
+
+        <button type="submit" class="btn-primary">Enviar consulta</button>
+        <p id="copyStatus" class="form-note" role="status"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div><strong>MORELEC</strong> · <span>morelecservices.com</span></div>
+      <a href="mailto:general.morelec@gmail.com">general.morelec@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const servicio = params.get("servicio");
+    if (servicio) {
+      const select = document.getElementById("servicioSelect");
+      for (const opt of select.options) {
+        if (opt.value.toLowerCase() === servicio.toLowerCase()) {
+          opt.selected = true;
+          break;
+        }
+      }
+    }
+
+    const copyBtn = document.getElementById("copyMailBtn");
+    const statusEl = document.getElementById("copyStatus");
+    copyBtn?.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("general.morelec@gmail.com");
+        statusEl.textContent = "Correo general.morelec@gmail.com copiado al portapapeles.";
+      } catch {
+        statusEl.textContent = "Escribe a general.morelec@gmail.com";
+      }
+    });
+  </script>
+</body>
+</html>
